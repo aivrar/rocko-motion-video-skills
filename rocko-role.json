@@ -3,48 +3,78 @@
   "pack_id": "rocko-motion-video-skills",
   "pack_kind": "skill_pack",
   "name": "Rocko Motion Video Skills",
-  "version": "1.0.0",
-  "description": "Curated motion graphics, kinetic typography, isometric diagrams, and launch video QA workflows.",
+  "version": "2.0.0",
+  "description": "Production motion graphics, video editing, beat-synced choreography, 3D product shots, VME and FFmpeg rendering, audio ducking, and launch promo craft.",
   "author": "aivrar",
   "license": "MIT",
   "recommended_apps": [],
   "skills": [
     {
       "name": "beat-synced-scene-transitions",
-      "description": "Align visual cuts, reveals, and camera accents to musical downbeats and audio transients with disciplined ducking and restraint.",
-      "file": "skills/beat-synced-scene-transitions.md",
+      "description": "Align visual cuts, reveals, and camera accents to musical downbeats using damped beat-reactor envelopes and cooldown restraint.",
+      "file": "skills\u002fbeat-synced-scene-transitions.md",
       "allowed_tools": []
     },
     {
       "name": "cinematic-product-promo-shots",
-      "description": "Compose structured product promo shot lists with hero framing, depth staging, camera easing, and crisp focal hierarchy.",
-      "file": "skills/cinematic-product-promo-shots.md",
+      "description": "Direct smooth dolly, orbit, crane, push-in, and rack-focus product promo shots with clear focal hierarchy and viewer pacing.",
+      "file": "skills\u002fcinematic-product-promo-shots.md",
       "allowed_tools": []
     },
     {
       "name": "isometric-system-diagrams",
-      "description": "Build clean, progressive isometric architecture and workflow diagrams that explain technical systems clearly in motion.",
-      "file": "skills/isometric-system-diagrams.md",
+      "description": "Construct clean layered isometric architecture diagrams with readable motion paths, progressive callouts, and uncluttered spacing.",
+      "file": "skills\u002fisometric-system-diagrams.md",
       "allowed_tools": []
     },
     {
       "name": "kinetic-typography-and-pacing",
-      "description": "Animate crisp headline reveals and timed captions with balanced reading dwell, typographic hierarchy, and safe margins.",
-      "file": "skills/kinetic-typography-and-pacing.md",
+      "description": "Animate crisp kinetic titles respecting reading-speed ceilings, title-safe margins, optical kerning, and purposeful stagger timing.",
+      "file": "skills\u002fkinetic-typography-and-pacing.md",
       "allowed_tools": []
     },
     {
       "name": "launch-video-storyboard-qa",
-      "description": "Audit promo video storyboards and rendered exports using FFprobe stream checks, keyframe sampling, and pacing reviews.",
-      "file": "skills/launch-video-storyboard-qa.md",
+      "description": "Audit 30 to 160 second launch and tutorial storyboards for hook retention, visual variety, zero dead air, and frame-verified exports.",
+      "file": "skills\u002flaunch-video-storyboard-qa.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "motion-easing-springs-and-choreography",
+      "description": "Select exact cubic-bezier curves, damped spring stiffness and damping ratios, anticipation, and follow-through for fluid motion.",
+      "file": "skills\u002fmotion-easing-springs-and-choreography.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "threejs-and-ashen-3d-motion-shots",
+      "description": "Capture deterministic 3D product turntables, camera splines, and lighting sweeps from Three.js and Ashen Core into video timelines.",
+      "file": "skills\u002fthreejs-and-ashen-3d-motion-shots.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "vme-timeline-ffmpeg-and-render-craft",
+      "description": "Configure VME and FFmpeg 1080p and 4K H.264 render pipelines with bt709 color consistency, crisp UI scaling, and FFprobe verification.",
+      "file": "skills\u002fvme-timeline-ffmpeg-and-render-craft.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "promo-audio-ducking-and-sound-design",
+      "description": "Master voiceovers to negative 14 LUFS with sidechain music ducking, EQ separation, and restrained riser and impact sound layering.",
+      "file": "skills\u002fpromo-audio-ducking-and-sound-design.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "color-grading-contrast-and-shortform-cuts",
+      "description": "Maintain brand-kit color contrast, filmic tone curves, and clean 16 by 9 to vertical shortform reframing without clipping UI captions.",
+      "file": "skills\u002fcolor-grading-contrast-and-shortform-cuts.md",
       "allowed_tools": []
     }
   ],
   "seasoning_receipt": {
     "mined_patterns": 0,
-    "curated_lessons": 7,
+    "curated_lessons": 20,
     "knowledge_records": 0,
-    "distilled_skills": 5,
+    "distilled_skills": 10,
     "redactions_applied": 0,
     "built_at": "2026-12-26T00:00:00+00:00"
   },
@@ -52,6 +82,6 @@
     "kind": "local",
     "repo_slug": null,
     "commit_sha": null,
-    "tag": "v1.0.0"
+    "tag": "v2.0.0"
   }
 }
