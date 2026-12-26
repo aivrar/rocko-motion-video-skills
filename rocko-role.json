@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "pack_id": "rocko-motion-video-skills",
+  "pack_kind": "skill_pack",
+  "name": "Rocko Motion Video Skills",
+  "version": "1.0.0",
+  "description": "Curated motion graphics, kinetic typography, isometric diagrams, and launch video QA workflows.",
+  "author": "aivrar",
+  "license": "MIT",
+  "recommended_apps": [],
+  "skills": [
+    {
+      "name": "beat-synced-scene-transitions",
+      "description": "Align visual cuts, reveals, and camera accents to musical downbeats and audio transients with disciplined ducking and restraint.",
+      "file": "skills/beat-synced-scene-transitions.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "cinematic-product-promo-shots",
+      "description": "Compose structured product promo shot lists with hero framing, depth staging, camera easing, and crisp focal hierarchy.",
+      "file": "skills/cinematic-product-promo-shots.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "isometric-system-diagrams",
+      "description": "Build clean, progressive isometric architecture and workflow diagrams that explain technical systems clearly in motion.",
+      "file": "skills/isometric-system-diagrams.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "kinetic-typography-and-pacing",
+      "description": "Animate crisp headline reveals and timed captions with balanced reading dwell, typographic hierarchy, and safe margins.",
+      "file": "skills/kinetic-typography-and-pacing.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "launch-video-storyboard-qa",
+      "description": "Audit promo video storyboards and rendered exports using FFprobe stream checks, keyframe sampling, and pacing reviews.",
+      "file": "skills/launch-video-storyboard-qa.md",
+      "allowed_tools": []
+    }
+  ],
+  "seasoning_receipt": {
+    "mined_patterns": 0,
+    "curated_lessons": 7,
+    "knowledge_records": 0,
+    "distilled_skills": 5,
+    "redactions_applied": 0,
+    "built_at": "2026-12-26T00:00:00+00:00"
+  },
+  "source": {
+    "kind": "local",
+    "repo_slug": null,
+    "commit_sha": null,
+    "tag": "v1.0.0"
+  }
+}
