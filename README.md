@@ -1,5 +1,7 @@
 # Rocko Motion Video Skills
 
+![Rocko Motion Video Skills](https://agentrocko.com/assets/skills/rocko-motion-video-skills-hero.png)
+
 Official MIT skill pack for Agent Rocko, version **2.0.0**. It covers motion graphics, launch promos, technical explainers, 3D product shots, and verified video delivery. [Agent Rocko](https://github.com/aivrar/AgentRocko)
 
 - [Wiki](https://github.com/aivrar/rocko-motion-video-skills/wiki)
